@@ -1,5 +1,21 @@
 # Changelog
 
+## [v4.5.0](https://github.com/uphold/process-manager/releases/tag/v4.5.0) (2026-12-11)
+
+- Add TypeScript type definitions [\#79](https://github.com/uphold/process-manager/pull/79) ([davidsousa5](https://github.com/davidsousa5))
+- Bump defu from 6.1.4 to 6.1.6 [\#62](https://github.com/uphold/process-manager/pull/62) ([dependabot](https://github.com/apps/dependabot))
+- Bump lodash from 4.17.23 to 4.18.1 [\#64](https://github.com/uphold/process-manager/pull/64) ([dependabot](https://github.com/apps/dependabot))
+- Bump basic-ftp from 5.2.0 to 5.2.2 [\#65](https://github.com/uphold/process-manager/pull/65) ([dependabot](https://github.com/apps/dependabot))
+- Bump js-yaml from 4.1.1 to 4.3.0 [\#67](https://github.com/uphold/process-manager/pull/67) ([dependabot](https://github.com/apps/dependabot))
+- Bump @babel/core from 7.28.5 to 7.29.7 [\#68](https://github.com/uphold/process-manager/pull/68) ([dependabot](https://github.com/apps/dependabot))
+- Bump ip-address from 10.1.0 to 10.7.7 [\#71](https://github.com/uphold/process-manager/pull/71) ([dependabot](https://github.com/apps/dependabot))
+- Bump js-yaml from 4.3.0 to 4.3.2 [\#72](https://github.com/uphold/process-manager/pull/72) ([dependabot](https://github.com/apps/dependabot))
+- Bump moment from 2.30.1 to 2.31.0 [\#73](https://github.com/uphold/process-manager/pull/73) ([dependabot](https://github.com/apps/dependabot))
+- Bump browserslist from 4.28.1 to 4.29.6 [\#74](https://github.com/uphold/process-manager/pull/74) ([dependabot](https://github.com/apps/dependabot))
+- Bump cross-spawn from 7.0.6 to 7.1.2 [\#75](https://github.com/uphold/process-manager/pull/75) ([dependabot](https://github.com/apps/dependabot))
+- Bump @humanfs/node from 0.16.7 to 0.16.8 [\#76](https://github.com/uphold/process-manager/pull/76) ([dependabot](https://github.com/apps/dependabot))
+- Bump brace-expansion from 1.1.12 to 1.1.22 [\#78](https://github.com/uphold/process-manager/pull/78) ([dependabot](https://github.com/apps/dependabot))
+
 ## [v4.4.1](https://github.com/uphold/process-manager/releases/tag/v4.4.1) (2026-03-27)
 
 - Bump lodash from 4.17.21 to 4.17.23 [\#57](https://github.com/uphold/process-manager/pull/57) ([dependabot](https://github.com/apps/dependabot))
