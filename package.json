@@ -15,6 +15,7 @@
   "license": "MIT",
   "author": "Uphold",
   "main": "src/index.js",
+  "types": "src/index.d.ts",
   "repository": "https://github.com/uphold/process-manager.git",
   "scripts": {
     "lint": "eslint",
