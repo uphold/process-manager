@@ -59,6 +59,12 @@ interface ProcessManager {
   configure(options?: { log?: Logger; timeout?: number | string }): void;
 
   /**
+   * Run all the handlers added for a hook, without starting the shutdown. The `args` are passed to each handler.
+   */
+
+  hook(type: Hook['type'], ...args: unknown[]): Promise<void> | undefined;
+
+  /**
    * Run a function repeatedly until the shutdown starts, waiting `interval` milliseconds between runs.
    *
    * The function can return an object with an `interval` property, in milliseconds, to override the interval before
